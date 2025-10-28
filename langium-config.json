@@ -1,0 +1,9 @@
+{
+    "projectName": "Aurora",
+    "languages": [{
+        "id": "aurora",
+        "grammar": "src/language/aurora.langium",
+        "fileExtensions": [".aurora"]
+    }],
+    "out": "src/language/generated"
+}

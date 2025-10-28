@@ -1,0 +1,5 @@
+> aurora-langium@0.2.29 build
+> tsc && tsc --project tsconfig.cjs.json && node esbuild.mjs
+
+[12:47:38] Build succeeded
+[12:47:38] Build succeeded

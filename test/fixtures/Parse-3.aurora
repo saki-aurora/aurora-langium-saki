@@ -1,0 +1,7 @@
+module: moduleA
+Issues:
+a : A
+
+Orders:
+Investigations:
+a(a)

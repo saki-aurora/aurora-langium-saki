@@ -1,0 +1,16 @@
+If
+
+to demonstrate conditionals
+
+for e.g.
+
+if age > 18,
+
+give Tylenol == 500 mg
+
+
+
+if body temp > 100 F
+
+give Tylenol = this.amt + that.amt
+

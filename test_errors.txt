@@ -1,0 +1,23 @@
+
+> aurora-langium@0.2.29 test
+> vitest run
+
+
+ RUN  v1.4.0 /Users/jarvis/Projects/aurora/aurora-langium-v4
+
+ ✓ test/parsing/custom-parsing.test.ts  (1 test) 42ms
+ ❯ test/aurora-arith/arith-parser.test.ts  (1 test | 1 failed) 47ms
+   ❯ test/aurora-arith/arith-parser.test.ts > ArithParserTest: binaryexpressions file works
+     → process.exit unexpectedly called with "1"
+ ❯ test/aurora-arith/arith-parser-ternary.test.ts  (1 test | 1 failed) 52ms
+   ❯ test/aurora-arith/arith-parser-ternary.test.ts > ArithParserTernaryTest: ternaryexpressions file works
+     → process.exit unexpectedly called with "1"
+ ❯ test/aurora-arith/arith-parser-multi.test.ts  (1 test | 1 failed) 59ms
+   ❯ test/aurora-arith/arith-parser-multi.test.ts > ArithParserMultiTest: multiexpressions file works
+     → process.exit unexpectedly called with "1"
+
+ Test Files  3 failed | 1 passed (4)
+      Tests  3 failed | 1 passed (4)
+   Start at  12:51:42
+   Duration  561ms (transform 128ms, setup 0ms, collect 1.43s, tests 200ms, environment 0ms, prepare 181ms)
+
